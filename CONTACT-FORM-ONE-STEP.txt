@@ -1,0 +1,25 @@
+CONTACT FORM — FINAL FORMSPREE CONFIGURATION
+=============================================
+
+The old FormSubmit endpoint has been replaced with Formspree.
+
+Recipient email to use in Formspree:
+dhakalaadesh659@gmail.com
+
+ONE REQUIRED CONNECTION (cannot be generated inside a ZIP):
+1. Sign in at https://formspree.io/ using dhakalaadesh659@gmail.com.
+2. Create a new form and verify the email address if requested.
+3. Formspree gives you an endpoint in this format:
+   https://formspree.io/f/xxxxxxxx
+4. Open index.html and replace:
+   https://formspree.io/f/xljnnqld
+   The endpoint is already installed in index.html.
+5. Upload the updated portfolio-master folder to your website hosting.
+
+The form uses a normal browser POST. It does not rely on PHP or the old AJAX handler.
+Do not display a success message until Formspree confirms the submission.
+
+IMPORTANT:
+The Formspree endpoint supplied for this site has been installed.
+invented, or created by editing local website files. Until you insert the endpoint,
+the form cannot deliver email. Do not share your Gmail password.

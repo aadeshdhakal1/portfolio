@@ -1,0 +1,16 @@
+CONTACT FORM EMAIL DELIVERY
+
+The contact form now uses FormSubmit's standard POST endpoint:
+https://formsubmit.co/dhakalaadesh659@gmail.com
+
+IMPORTANT ONE-TIME ACTIVATION:
+1. Upload/replace the website files on your hosting.
+2. Open the live website using its https:// address (not by opening index.html on your computer).
+3. Submit one real test message from the Contact page.
+4. Open the inbox for dhakalaadesh659@gmail.com and also check Spam/Junk.
+5. Find FormSubmit's activation/confirmation email and click its confirmation link.
+6. Submit another test message. New submissions should then be forwarded to that Gmail address.
+
+FormSubmit holds submissions until the recipient confirms the address. This is a requirement
+of the email service and cannot be completed by editing website files. Email delivery cannot
+be verified from the ZIP alone; it must be tested on the live hosted website.
